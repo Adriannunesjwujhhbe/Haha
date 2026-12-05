@@ -137,7 +137,7 @@ jobs:
           }
           else {
               Set-LocalUser `
-                  -Name "rdpuser" `
+                  -Name "rdpusergg" `
                   -Password $password `
                   -PasswordNeverExpires $true
 
