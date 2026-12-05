@@ -130,7 +130,7 @@ jobs:
 
           if ($null -eq $user) {
               New-LocalUser `
-                  -Name "rdpuser" `
+                  -Name "rdpusergg" `
                   -Password $password `
                   -Description "RDP User" `
                   -PasswordNeverExpires
